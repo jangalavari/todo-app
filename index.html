@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tasks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="app">
+
+    <header class="app-header">
+      <div class="app-heading">
+        <h1>Tasks</h1>
+        <p class="subtitle">Stay on top of your day</p>
+      </div>
+      <div class="progress-ring">
+        <span id="progress-pct" class="progress-pct">0%</span>
+      </div>
+    </header>
+
+    <form id="task-form" class="task-form" autocomplete="off">
+      <div class="input-wrap">
+        <svg class="input-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 5v14M5 12h14"/>
+        </svg>
+        <input
+          type="text"
+          id="task-input"
+          class="task-input"
+          placeholder="Add a new task…"
+          aria-label="New task">
+      </div>
+      <button type="submit" class="add-btn">Add</button>
+    </form>
+
+    <div class="meter" aria-hidden="true">
+      <div id="meter-fill" class="meter-fill"></div>
+    </div>
+
+    <p id="counter" class="counter"></p>
+
+    <ul id="task-list" class="task-list"></ul>
+
+    <div id="empty-state" class="empty-state">
+      <svg class="empty-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M9 11l3 3L22 4"/>
+        <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+      </svg>
+      <p class="empty-title">Nothing here yet</p>
+      <p class="empty-hint">Add your first task to get started.</p>
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

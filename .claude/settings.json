@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Read",
+
+      "Bash(mvn *)",
+      "Bash(./mvnw *)",
+      "Bash(java -version)",
+      "Bash(javac -version)",
+      "Bash(java -jar *)",
+
+      "Bash(curl http://localhost:8080*)",
+      "Bash(curl -s http://localhost:8080*)",
+      "Bash(curl -i http://localhost:8080*)",
+      "Bash(curl -v http://localhost:8080*)",
+      "Bash(curl -X GET http://localhost:8080*)",
+      "Bash(curl -X POST http://localhost:8080*)",
+      "Bash(curl -X PUT http://localhost:8080*)",
+      "Bash(curl -X DELETE http://localhost:8080*)",
+      "Bash(curl http://localhost:5500*)",
+      "Bash(curl -s http://localhost:5500*)",
+
+      "Bash(mysql --version)",
+      "Bash(mysql -u busbooking *)",
+      "Bash(systemctl is-active *)",
+      "Bash(systemctl status *)",
+
+      "Bash(python3 -m http.server *)",
+
+      "Bash(git status*)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git show*)",
+      "Bash(git branch*)",
+
+      "Bash(ls *)",
+      "Bash(cat *)",
+      "Bash(head *)",
+      "Bash(tail *)",
+      "Bash(grep *)",
+      "Bash(find *)",
+      "Bash(tree *)",
+      "Bash(wc *)",
+      "Bash(command -v *)",
+      "Bash(which *)"
+    ],
+    "deny": [
+      "Bash(rm -rf *)",
+      "Bash(git push --force*)",
+      "Bash(git push -f*)",
+      "Read(./bus-booking/src/main/resources/application.properties)",
+      "Read(./.env)",
+      "Read(./bus-booking/.env)"
+    ]
+  }
+}
